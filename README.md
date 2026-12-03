@@ -52,8 +52,6 @@ Not sure which Mac you have? Apple menu â†’ **About This Mac**: "Chip: Apple Mâ€
 
 Windows 11 on ARM runs the 64-bit Windows version through Windows' built-in emulation.
 
-Each release also lists the **SHA-256** checksum of every file, so you can check that the download is complete and unchanged.
-
 ## Install
 
 ### macOS
