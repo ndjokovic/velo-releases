@@ -6,7 +6,7 @@ Velo is a desktop app for macOS and Windows. You give it an Excel sheet (or a JS
 
 Everything happens on your computer. Your files are never uploaded anywhere, so it works for personal data that GDPR or company policy keeps off online tools.
 
-> **Download:** go to [**Releases**](../../releases/latest) and pick the file for your computer (see [Which file do I need?](#which-file-do-i-need)).
+> **Download:** go to [**Releases**](../../releases) and pick the file for your computer (see [Which file do I need?](#which-file-do-i-need)).
 
 ---
 
@@ -40,7 +40,7 @@ Velo never sends email itself: it only writes drafts that you open in your mail 
 
 ## Which file do I need?
 
-Open the [latest release](../../releases/latest) and download one file:
+Open [Releases](../../releases), take the newest release at the top, and download one file from its **Assets**:
 
 | Your computer | File |
 |---|---|
