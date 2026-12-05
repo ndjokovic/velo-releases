@@ -1,4 +1,4 @@
-# Velo — Generate Documents
+# Velodia — Generate Documents
 
 **Turn one Excel sheet and one template into hundreds of ready documents in seconds. 100% offline and private.**
 
