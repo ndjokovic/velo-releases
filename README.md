@@ -38,6 +38,21 @@ Velodia never sends email itself: it only writes drafts that you open in your ma
 - **Light and dark theme**, built-in Help with screenshots on every step, and sample files to try it out.
 - **Nothing else to install**: Velodia brings its own Java runtime. Microsoft Office is not required (when Word is installed, Velodia can use it to make PDFs that look exactly like in Word; otherwise it uses its built-in converter).
 
+## Free and full version
+
+| | Free | Full version |
+|---|---|---|
+| Price | Free, no time limit, no account | **US$119 once** per computer (seat), sales tax and VAT included |
+| Rows per run | Up to 25 | Unlimited |
+| Features | All six outputs and every feature | The same |
+| Updates | — | Free updates for every 1.x version |
+
+- **Buy:** in Velodia, click **Buy full version** (or go to [Pricing](https://generatedocuments.app/pricing)). Payment is handled by Paddle. When you buy from inside the app, it unlocks by itself a few seconds after payment.
+- **Bought on the website, or on a new computer?** In Velodia, open **Settings → License → Restore purchase** and enter the email you used to pay. You get a link by email that shows your seats; click **Activate** for this computer.
+- **More computers:** each seat is one active computer. Choose the quantity at checkout to buy several.
+- **Moving to another computer:** on the old one, **Settings → License → Deactivate this computer**; then Restore purchase on the new one. If the old computer is gone, the emailed link lets you free its seat. A seat can move up to 3 times in 30 days.
+- No license key to copy and no account: your purchase email identifies your license.
+
 ## Which file do I need?
 
 Open [Releases](../../releases), take the newest release at the top, and download one file from its **Assets**:
@@ -86,17 +101,20 @@ The portable version changes nothing on your system: it doesn't add a Start menu
 ## Your data and privacy
 
 - Velodia works **offline**. Your sheets, templates and generated documents never leave your computer.
-- No account, no sign-in, no tracking.
+- No account, no sign-in, no tracking. The free version never connects to the internet.
+- The full version talks to our license server only when you buy, activate, restore or deactivate, and about once a week to confirm the license. It sends a random installation ID, a one-way hash of hardware properties (the properties themselves never leave the computer), the computer's name, the operating system and Velodia version, and your purchase email only when you use Restore purchase; never your files or their content. Without internet it keeps working with its last confirmation. Details: [Privacy policy](https://generatedocuments.app/legal/privacy).
 - Logs are off by default. When you turn them on (to report a problem), they never contain cell values or document content.
 
 Where Velodia keeps its own files (the folders are still named `Velo`, the app's old name, so nothing is lost when you update):
 
 | | macOS | Windows |
 |---|---|---|
-| Settings and history | `~/Library/Application Support/Velo` | `%APPDATA%\Velo` |
+| Settings, history and license (`license.json`) | `~/Library/Application Support/Velo` | `%APPDATA%\Velo` |
 | Logs (only if turned on) | `~/Library/Logs/Velo` | `%LOCALAPPDATA%\Velo\Logs` |
 
 ## Uninstall
+
+**Full version:** before you remove Velodia for good, open **Settings → License → Deactivate this computer** so the seat is free for another computer. (Forgot? Use Restore purchase on the new computer; the emailed link lets you free the old seat.)
 
 - **macOS:** move **Velodia** from Applications to the Trash. To remove everything, also delete the two folders above.
 - **Windows (installer):** **Settings → Apps → Installed apps → Velodia → Uninstall**. Your settings in `%APPDATA%\Velo` are kept; delete that folder to remove everything.
@@ -104,7 +122,7 @@ Where Velodia keeps its own files (the folders are still named `Velo`, the app's
 
 ## Known limitations
 
-- Velodia is in **testing**. Builds are not yet notarized (macOS) or code-signed (Windows), hence the warnings above.
+- Builds are not yet notarized (macOS) or code-signed (Windows), hence the warnings above.
 - **Intel Macs** are not supported yet.
 - In **`.doc`** templates, placeholders in headers, footers, text boxes and footnotes are not filled (the match report says so). Save the template as `.docx` to use them.
 - Automatic update check is not active yet: check this page for new versions.
@@ -115,4 +133,4 @@ Please [open an issue](../../issues) and describe what you did and what happened
 
 ## License
 
-Velodia is free to use during testing. The source code is not public. The third-party libraries and fonts that Velodia includes, and their licenses, are listed in the app under **Help → Licenses**.
+Velodia is free to use for up to 25 rows per run; the full version is a one-time purchase ([Pricing](https://generatedocuments.app/pricing), [Terms](https://generatedocuments.app/legal/terms), [Refund policy](https://generatedocuments.app/legal/refunds)). The source code is not public. The third-party libraries and fonts that Velodia includes, and their licenses, are listed in the app under **Help → Licenses**.
